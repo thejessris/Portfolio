@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Thejessri S - Portfolio</title>
+
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      margin: 0;
+      background: #f9f9f9;
+      color: #333;
+      transition: background 0.3s, color 0.3s;
+    }
+
+    header {
+      background: #2c3e50;
+      color: white;
+      padding: 2rem;
+      text-align: center;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 2.5rem;
+    }
+
+    header a {
+      color: #f39c12;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    nav {
+      background: #34495e;
+      display: flex;
+      justify-content: center;
+      padding: 0.5rem;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 1rem;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      color: #f39c12;
+    }
+
+    section {
+      padding: 2rem;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    h2 {
+      color: #2c3e50;
+      border-bottom: 2px solid #f39c12;
+      display: inline-block;
+      margin-bottom: 1rem;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 1rem;
+    }
+
+    .card {
+      background: white;
+      padding: 1.2rem;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+      transition: all 0.3s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-8px);
+    }
+
+    footer {
+      background: #2c3e50;
+      color: white;
+      text-align: center;
+      padding: 1rem;
+      margin-top: 2rem;
+    }
+
+    .contact a {
+      color: #f39c12;
+      text-decoration: none;
+    }
+
+    /* Dark Mode */
+    .dark-mode {
+      background: #1e1e1e;
+      color: #ddd;
+    }
+
+    .dark-mode header,
+    .dark-mode footer {
+      background: #111;
+    }
+
+    .dark-mode nav {
+      background: #222;
+    }
+
+    .dark-mode .card {
+      background: #2a2a2a;
+      color: #ddd;
+    }
+
+    .dark-mode h2 {
+      color: #fff;
+    }
+
+    .toggle-btn {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      background: #f39c12;
+      color: white;
+      border: none;
+      padding: 10px 15px;
+      border-radius: 5px;
+      cursor: pointer;
+      font-weight: bold;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Header -->
+  <header>
+    <h1>Thejessri S</h1>
+    <p>Aspiring AI & ML Engineer | Python & Java Developer</p>
+    <p>📍 Chennai, Tamil Nadu | ✉️ thejessris@gmail.com | 📞 8838188200</p>
+    <p>
+      <a href="https://linkedin.com" target="_blank">LinkedIn</a> | 
+      <a href="https://github.com" target="_blank">GitHub</a>
+    </p>
+  </header>
+
+  <!-- Navigation -->
+  <nav>
+    <a href="#objective">Objective</a>
+    <a href="#education">Education</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#hackathons">Hackathons</a>
+    <a href="#internships">Internships</a>
+    <a href="#certifications">Certifications</a>
+    <a href="#conferences">Conferences</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <!-- Career Objective -->
+  <section id="objective">
+    <h2>Career Objective</h2>
+    <div class="card">
+      <p>
+        Aspiring AI & ML engineering student with a strong foundation in Python and Java, 
+        seeking an entry-level role to apply technical skills and grow in a learning-driven organization.
+      </p>
+    </div>
+  </section>
+
+  <!-- Education -->
+  <section id="education">
+    <h2>Education</h2>
+    <div class="card">
+      <p><strong>B.Tech AIML</strong>, Panimalar Engineering College (2023 - 2027)</p>
+      <p>CGPA: 8.92/10</p>
+      <p>Class XII - Vailankanni Public School (2023) - 86.72%</p>
+      <p>Class X - Vailankanni Public School (2021) - 89.84%</p>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills">
+    <h2>Technical Skills</h2>
+    <div class="grid">
+      <div class="card"><strong>Languages:</strong> Python, Java</div>
+      <div class="card"><strong>Web:</strong> React, JavaScript, HTML, CSS, Node.js</div>
+      <div class="card"><strong>Databases:</strong> SQL</div>
+      <div class="card"><strong>Tools:</strong> VS Code, Google Colab, Jupyter, Eclipse</div>
+      <div class="card"><strong>OS:</strong> Linux, Windows</div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>AI Chrome Extension DApp</h3>
+        <p>Transforms passive surfing into an AI-assisted experience.</p>
+      </div>
+      <div class="card">
+        <h3>Traffic Flow Optimization</h3>
+        <p>Reinforcement learning for real-time traffic signal control.</p>
+      </div>
+      <div class="card">
+        <h3>Smart Hybrid Plant Disease Prediction</h3>
+        <p>Predicts plant disease probability using ML image analysis.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Hackathons -->
+  <section id="hackathons">
+    <h2>Hackathons</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Smart India Hackathon 2025</h3>
+        <p>Shortlisted among 600+ teams. Team Lead - TechKids. Built Blockchain Healthcare DApp.</p>
+      </div>
+      <div class="card">
+        <h3>TATA Crucible 2025</h3>
+        <p>Participated in Campus Quiz and earned certificate.</p>
+      </div>
+      <div class="card">
+        <h3>TCS CodeVita 2025</h3>
+        <p>Completed coding quizzes and earned badges.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Internships -->
+  <section id="internships">
+    <h2>Internships</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Machine Learning Intern - GetSetAI</h3>
+        <p>09/2025 - 02/2026</p>
+        <p>Developed AI short video generator using LLMs, reducing manual content creation by 40%.</p>
+      </div>
+      <div class="card">
+        <h3>AI & Prompt Engineering Intern - VaultOfCodes</h3>
+        <p>06/2025 - 07/2025</p>
+        <p>Optimized backend prompts and frontend interfaces, improving relevance by 30%.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Certifications -->
+  <section id="certifications">
+    <h2>Certifications</h2>
+    <div class="grid">
+      <div class="card">Oracle Cloud Infrastructure Certified Data Science Professional</div>
+      <div class="card">Mastering Generative AI - Udemy</div>
+    </div>
+  </section>
+
+  <!-- Conferences -->
+  <section id="conferences">
+    <h2>Conferences</h2>
+    <div class="grid">
+      <div class="card">Bits N' Bytes Cybersecurity Education Corp Webinar (23/03/2024)</div>
+      <div class="card">AI Ad Creation Masterclass - 100x Engineers (19/08/2025)</div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact">
+    <h2>Contact</h2>
+    <div class="card contact">
+      <p>Email: <a href="mailto:thejessris@gmail.com">thejessris@gmail.com</a></p>
+      <p>Phone: <a href="tel:8838188200">8838188200</a></p>
+      <p>Location: Chennai, Tamil Nadu</p>
+    </div>
+  </section>
+
+  <footer>
+    © 2026 Thejessri S | Built with HTML & CSS
+  </footer>
+
+  <button class="toggle-btn" onclick="toggleDarkMode()">Dark Mode</button>
+
+  <script>
+    function toggleDarkMode() {
+      document.body.classList.toggle("dark-mode");
+    }
+  </script>
+
+</body>
+</html>
